@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     <title>Magnolia Rain Tree - Premium Plots in Bidadi</title>
     
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -24,18 +24,25 @@
         }
 
         * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; scroll-behavior: smooth; }
-        body { color: var(--text-dark); line-height: 1.6; overflow-x: hidden; background-color: #fff; }
+        
+        body { 
+            color: var(--text-dark); 
+            line-height: 1.5; 
+            overflow-x: hidden; 
+            background-color: #fff; 
+            width: 100%;
+        }
 
         /* --- BUTTONS --- */
         .btn {
-            padding: 12px 25px;
+            padding: 10px 20px;
             border: none;
             border-radius: 5px;
             cursor: pointer;
             font-weight: 600;
             transition: var(--transition);
             text-transform: uppercase;
-            font-size: 0.9rem;
+            font-size: 0.85rem;
             letter-spacing: 0.5px;
             display: inline-block;
         }
@@ -47,7 +54,7 @@
         /* --- HEADER --- */
         header {
             background-color: var(--primary-color);
-            padding: 15px 5%;
+            padding: 10px 5%;
             display: flex;
             justify-content: space-between;
             align-items: center;
@@ -56,8 +63,9 @@
             z-index: 1000;
             border-bottom: 2px solid var(--accent-color);
             box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+            height: 80px;
         }
-        .logo { display: flex; align-items: center; height: 50px; }
+        .logo { display: flex; align-items: center; height: 45px; }
         .logo img { max-height: 100%; width: auto; object-fit: contain; }
 
         /* --- HERO SECTION --- */
@@ -67,13 +75,15 @@
             display: flex;
             align-items: center;
             justify-content: center;
-            background: url('./image/hero.jpg') center/cover no-repeat;
-            padding: 120px 5% 50px;
+            background: url('./image/hero.jpg') center/cover no-repeat; /* Ensure you have this image or a placeholder */
+            /* Add a fallback background color */
+            background-color: #0c2b4b; 
+            padding: 100px 5% 40px;
         }
         .hero-overlay {
             position: absolute;
             top: 0; left: 0; width: 100%; height: 100%;
-            background: linear-gradient(135deg, rgba(12, 43, 75, 0.85) 0%, rgba(12, 43, 75, 0.4) 100%);
+            background: linear-gradient(135deg, rgba(12, 43, 75, 0.9) 0%, rgba(12, 43, 75, 0.5) 100%);
         }
         .hero-container {
             position: relative;
@@ -84,50 +94,49 @@
             flex-wrap: wrap;
             justify-content: space-between;
             align-items: flex-start;
-            gap: 40px;
+            gap: 30px;
         }
         
-        .hero-text { flex: 1; color: #fff; min-width: 300px; margin-top: 20px; }
+        .hero-text { flex: 1; color: #fff; min-width: 300px; margin-top: 10px; }
         .hero-badge { 
             background: #27ae60; color: #fff; 
-            padding: 5px 15px; font-weight: 600; font-size: 0.85rem; 
-            border-radius: 50px; display: inline-block; margin-bottom: 15px; 
+            padding: 4px 12px; font-weight: 600; font-size: 0.8rem; 
+            border-radius: 50px; display: inline-block; margin-bottom: 10px; 
             box-shadow: 0 4px 10px rgba(0,0,0,0.2);
         }
         .rera-tag {
             display: inline-block;
-            font-size: 0.8rem;
+            font-size: 0.75rem;
             background: rgba(255,255,255,0.1);
             border: 1px solid rgba(255,255,255,0.3);
             padding: 5px 10px;
             border-radius: 4px;
             margin-top: 10px;
         }
-        .hero-text h1 { font-size: clamp(2.5rem, 5vw, 4rem); line-height: 1.1; margin-bottom: 20px; font-weight: 700; }
-        .hero-text p { font-size: 1.1rem; opacity: 0.9; margin-bottom: 30px; max-width: 500px; }
+        .hero-text h1 { font-size: clamp(2rem, 4vw, 3.5rem); line-height: 1.1; margin-bottom: 15px; font-weight: 700; }
+        .hero-text p { font-size: 1rem; opacity: 0.9; margin-bottom: 20px; max-width: 500px; }
         .price-tag { 
-            font-size: 2.2rem; font-weight: 700; color: var(--accent-color); 
+            font-size: 2rem; font-weight: 700; color: var(--accent-color); 
             text-shadow: 0 2px 4px rgba(0,0,0,0.3);
-            margin-bottom: 10px;
+            margin-bottom: 5px;
         }
 
         /* --- HERO FORM & POPUP FORM STYLES --- */
         .lead-form-box {
             background: rgba(255, 255, 255, 0.98);
-            padding: 30px;
+            padding: 25px;
             border-radius: 12px;
             box-shadow: 0 20px 50px rgba(0,0,0,0.4);
             width: 100%;
-            max-width: 380px;
-            border-top: 6px solid var(--accent-color);
+            max-width: 360px;
+            border-top: 5px solid var(--accent-color);
             position: relative;
         }
-        .form-header { text-align: center; margin-bottom: 20px; }
-        .form-header h3 { color: var(--primary-color); font-size: 1.5rem; }
-        .form-header span { font-size: 0.85rem; color: #666; display: block; margin-top: 5px; }
+        .form-header { text-align: center; margin-bottom: 15px; }
+        .form-header h3 { color: var(--primary-color); font-size: 1.4rem; margin-bottom: 0; }
+        .form-header span { font-size: 0.8rem; color: #666; display: block; margin-top: 2px; }
         
-        /* Input Group with Icon */
-        .input-group { position: relative; margin-bottom: 15px; }
+        .input-group { position: relative; margin-bottom: 12px; }
         .input-group i { 
             position: absolute; 
             left: 15px; 
@@ -135,14 +144,15 @@
             transform: translateY(-50%); 
             color: #888; 
             z-index: 10;
+            font-size: 0.9rem;
         }
         .form-control { 
             width: 100%; 
-            padding: 14px 14px 14px 45px; /* Added padding-left for icon */
+            padding: 12px 12px 12px 40px; 
             border: 1px solid #ddd; 
             border-radius: 6px; 
             outline: none; 
-            font-size: 0.95rem; 
+            font-size: 0.9rem; 
             background: #f9f9f9; 
             transition: var(--transition); 
         }
@@ -152,10 +162,10 @@
             width: 100%;
             background: linear-gradient(45deg, var(--primary-color), var(--primary-light));
             color: #fff;
-            padding: 14px;
+            padding: 12px;
             border: none;
             border-radius: 6px;
-            font-size: 1rem;
+            font-size: 0.95rem;
             font-weight: 600;
             cursor: pointer;
             transition: 0.3s;
@@ -163,7 +173,6 @@
         }
         .btn-submit:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(12, 43, 75, 0.4); }
 
-        /* Close Icon for Popup */
         .close-popup-icon {
             position: absolute;
             top: 15px;
@@ -176,19 +185,19 @@
         .close-popup-icon:hover { color: red; transform: rotate(90deg); }
 
         /* --- SECTIONS COMMON --- */
-        .section-padding { padding: 80px 5%; }
-        .section-header { text-align: center; margin-bottom: 50px; }
-        .section-header h2 { font-size: 2.2rem; color: var(--primary-color); margin-bottom: 10px; position: relative; display: inline-block; }
-        .section-header h2::after { content: ''; position: absolute; width: 60px; height: 3px; background: var(--accent-color); bottom: -10px; left: 50%; transform: translateX(-50%); }
+        .section-padding { padding: 60px 5%; }
+        .section-header { text-align: center; margin-bottom: 40px; }
+        .section-header h2 { font-size: 1.8rem; color: var(--primary-color); margin-bottom: 5px; position: relative; display: inline-block; }
+        .section-header h2::after { content: ''; position: absolute; width: 60px; height: 3px; background: var(--accent-color); bottom: -8px; left: 50%; transform: translateX(-50%); }
         .bg-light { background: var(--light-bg); }
 
         /* --- STATS HIGHLIGHTS --- */
         .stats-container {
-            display: flex; /* Changed from grid to flex to center them since we removed 2 */
+            display: flex;
             justify-content: center;
             flex-wrap: wrap;
-            gap: 20px;
-            margin-top: -50px;
+            gap: 15px;
+            margin-top: -40px;
             position: relative;
             z-index: 10;
             max-width: 1200px;
@@ -198,26 +207,33 @@
         }
         .stat-box {
             background: #fff;
-            padding: 25px;
+            padding: 20px;
             text-align: center;
             border-radius: 8px;
             box-shadow: 0 10px 30px rgba(0,0,0,0.1);
             border-bottom: 4px solid var(--accent-color);
-            min-width: 200px;
+            min-width: 180px;
             flex: 1;
             max-width: 300px;
         }
-        .stat-box i { font-size: 2rem; color: var(--primary-color); margin-bottom: 10px; }
-        .stat-box h3 { font-size: 1.5rem; color: var(--text-dark); font-weight: 700; }
-        .stat-box p { font-size: 0.9rem; color: var(--text-gray); }
+        .stat-box i { font-size: 1.8rem; color: var(--primary-color); margin-bottom: 8px; }
+        .stat-box h3 { font-size: 1.3rem; color: var(--text-dark); font-weight: 700; }
+        .stat-box p { font-size: 0.85rem; color: var(--text-gray); }
 
         /* --- ABOUT & BUILDER --- */
-        .about-grid, .builder-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 50px; align-items: center; max-width: 1200px; margin: 0 auto; }
-        .about-img img, .builder-img img { width: 100%; border-radius: 10px; box-shadow: 20px 20px 0 var(--light-bg); border: 2px solid var(--accent-color); }
-        .builder-logo { max-width: 150px; margin-bottom: 20px; }
+        .about-grid, .builder-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px; align-items: center; max-width: 1200px; margin: 0 auto; }
+        .about-img img, .builder-img img { width: 100%; border-radius: 10px; box-shadow: 15px 15px 0 var(--light-bg); border: 2px solid var(--accent-color); }
+        .builder-logo { max-width: 140px; margin-bottom: 15px; }
 
-        /* --- AMENITIES --- */
-        .amenities-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 20px; max-width: 1200px; margin: 0 auto; }
+        /* --- AMENITIES (UPDATED TO 4 COLUMNS) --- */
+        .amenities-grid { 
+            display: grid; 
+            /* Changed from auto-fill to exactly 4 columns */
+            grid-template-columns: repeat(4, 1fr); 
+            gap: 20px; 
+            max-width: 1200px; 
+            margin: 0 auto; 
+        }
         .amenity-card { 
             background: #fff; padding: 25px 15px; text-align: center; border-radius: 8px; 
             box-shadow: 0 5px 15px rgba(0,0,0,0.05); transition: var(--transition); 
@@ -225,27 +241,27 @@
         }
         .amenity-card:hover { transform: translateY(-5px); border-color: var(--accent-color); box-shadow: 0 10px 20px rgba(0,0,0,0.1); }
         .amenity-card i { font-size: 1.8rem; color: var(--primary-color); margin-bottom: 15px; }
-        .amenity-card h4 { font-size: 0.95rem; color: var(--text-dark); font-weight: 600; }
+        .amenity-card h4 { font-size: 1rem; color: var(--text-dark); font-weight: 600; }
 
         /* --- PLOT CONFIG --- */
         .plot-table-container { max-width: 1000px; margin: 0 auto; overflow-x: auto; background: #fff; border-radius: 10px; box-shadow: var(--shadow); }
         table { width: 100%; border-collapse: collapse; min-width: 600px; }
-        th { background: var(--primary-color); color: #fff; padding: 15px; text-align: left; }
-        td { padding: 15px; border-bottom: 1px solid #eee; color: var(--text-gray); }
+        th { background: var(--primary-color); color: #fff; padding: 12px; text-align: left; font-size: 0.95rem; white-space: nowrap; }
+        td { padding: 12px; border-bottom: 1px solid #eee; color: var(--text-gray); font-size: 0.9rem; white-space: nowrap; }
         tr:hover { background-color: #f9f9f9; }
 
         /* --- FAQ SECTION --- */
         .faq-container { max-width: 800px; margin: 0 auto; }
         .faq-item {
             background: #fff;
-            margin-bottom: 15px;
+            margin-bottom: 10px;
             border-radius: 5px;
             box-shadow: 0 2px 10px rgba(0,0,0,0.05);
             overflow: hidden;
             border-left: 4px solid var(--accent-color);
         }
         .faq-question {
-            padding: 20px;
+            padding: 15px 20px;
             font-weight: 600;
             color: var(--primary-color);
             cursor: pointer;
@@ -254,6 +270,7 @@
             align-items: center;
             background: #fff;
             transition: 0.3s;
+            font-size: 0.95rem;
         }
         .faq-question:hover { background: #f9f9f9; }
         .faq-question i { transition: transform 0.3s ease; color: var(--accent-color); }
@@ -264,9 +281,9 @@
             background: #fcfcfc;
             padding: 0 20px;
             color: #555;
-            font-size: 0.95rem;
+            font-size: 0.9rem;
         }
-        .faq-item.active .faq-answer { max-height: 300px; padding: 15px 20px; border-top: 1px solid #eee; }
+        .faq-item.active .faq-answer { max-height: 500px; padding: 15px 20px; border-top: 1px solid #eee; }
         .faq-item.active .faq-question i { transform: rotate(180deg); }
 
         /* --- GALLERY --- */
@@ -277,38 +294,83 @@
 
         /* --- CONTACT & FOOTER --- */
         .contact-grid { display: grid; grid-template-columns: 1fr 1.5fr; gap: 30px; max-width: 1200px; margin: 0 auto; }
-        .contact-card { background: var(--primary-color); color: #fff; padding: 40px; border-radius: 10px; }
-        .contact-row { display: flex; align-items: flex-start; gap: 15px; margin-bottom: 30px; }
-        .contact-row i { font-size: 1.2rem; color: var(--accent-color); margin-top: 5px; }
-        .map-wrapper { border-radius: 10px; overflow: hidden; box-shadow: var(--shadow); min-height: 400px; }
+        .contact-card { background: var(--primary-color); color: #fff; padding: 30px; border-radius: 10px; }
+        .contact-row { display: flex; align-items: flex-start; gap: 15px; margin-bottom: 20px; }
+        .contact-row i { font-size: 1.1rem; color: var(--accent-color); margin-top: 4px; }
+        .map-wrapper { border-radius: 10px; overflow: hidden; box-shadow: var(--shadow); min-height: 350px; }
         
-        footer { background: #051626; color: #aaa; padding: 60px 5% 20px; font-size: 0.9rem; }
-        /* Simplified Footer layout for just Logo/Privacy */
+        footer { background: #051626; color: #aaa; padding: 50px 5% 20px; font-size: 0.9rem; }
         .footer-content { 
             display: flex; 
             flex-direction: column; 
             align-items: center; 
             text-align: center;
-             
+            max-width: 800px; 
+            margin: 0 auto 30px; 
+            border-bottom: 1px solid rgba(255,255,255,0.1); 
+            padding-bottom: 30px; 
         }
 
         /* --- MODALS --- */
-        .popup-overlay { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.85); z-index: 2000; justify-content: center; align-items: center; backdrop-filter: blur(5px); }
+        .popup-overlay { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.85); z-index: 2000; justify-content: center; align-items: center; backdrop-filter: blur(5px); padding: 15px; }
+        /* Add scroll for small screens/landscape in popup */
+        .popup-overlay .lead-form-box { max-height: 90vh; overflow-y: auto; }
+        
         #imageModal { display: none; position: fixed; z-index: 3000; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.95); justify-content: center; align-items: center; }
         #modalImg { max-width: 90%; max-height: 90vh; border: 2px solid #fff; border-radius: 4px; }
         .close-modal { position: absolute; top: 20px; right: 30px; color: #fff; font-size: 40px; cursor: pointer; transition: 0.3s; }
 
-        /* --- RESPONSIVE --- */
+       
+        /* --- RESPONSIVE MOBILE VIEW (UPDATED) --- */
         @media (max-width: 768px) {
-            .hero-text h1 { font-size: 2.2rem; }
-            .hero-text { text-align: center; }
-            .hero-container { flex-direction: column; justify-content: center; align-items: center; }
-            .price-tag { text-align: center; display: block; width: 100%; }
-            .lead-form-box { max-width: 100%; margin-top: 20px; }
-            .stats-container { margin-top: 30px; padding-bottom: 30px; }
-            .contact-grid { grid-template-columns: 1fr; }
-            header { padding: 15px 5%; }
-            .amenities-grid { grid-template-columns: repeat(2, 1fr); }
+            /* Tighter Header */
+            header { padding: 10px 5%; height: 60px; }
+            .logo img { height: 35px; } /* Smaller logo on mobile */
+            .btn { padding: 8px 15px; font-size: 0.75rem; }
+
+            /* Tighter Hero Section */
+            .hero { padding: 80px 5% 40px; } 
+            .hero-text { text-align: center; min-width: 100%; }
+            .hero-text h1 { font-size: 2rem; margin-bottom: 10px; }
+            .hero-container { flex-direction: column; justify-content: center; align-items: center; gap: 20px; }
+            .hero-text p { margin: 0 auto 20px; }
+            
+            /* Center elements */
+            .price-tag { text-align: center; display: block; width: 100%; font-size: 1.8rem; }
+            .lead-form-box { margin-top: 10px; width: 100%; max-width: 100%; }
+            
+            /* Fix Stats overlap and stacking */
+            .stats-container { margin-top: 30px; padding-bottom: 0; gap: 10px; }
+            .stat-box { 
+                min-width: 45%; /* Allows 2 items per row on mobile */
+                padding: 15px 10px; 
+            }
+            .stat-box h3 { font-size: 1.1rem; }
+
+            /* Tighter Sections */
+            .section-padding { padding: 40px 5%; }
+            .section-header { margin-bottom: 30px; }
+            .section-header h2 { font-size: 1.5rem; }
+            
+            /* Fix Horizontal Scroll on Grid */
+            .about-grid, .builder-grid { grid-template-columns: 1fr; gap: 30px; }
+            .about-text, .builder-text { text-align: center; }
+            
+            /* Amenities: Maintain 2 columns on mobile for better readability */
+            .amenities-grid { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+            .amenity-card { padding: 15px 5px; }
+            .amenity-card i { font-size: 1.4rem; }
+            
+            /* Contact */
+            .contact-grid { grid-template-columns: 1fr; gap: 20px; }
+            .contact-card { padding: 25px 20px; }
+            .map-wrapper { min-height: 250px; }
+            
+            /* Footer adjustments */
+            footer { padding: 30px 5% 20px; }
+
+            /* Remove offset for shadow image to fit screen */
+            .about-img img, .builder-img img { box-shadow: 8px 8px 0 var(--light-bg); }
         }
     </style>
 </head>
@@ -316,12 +378,12 @@
 
     <header>
         <div class="logo">
-            <img src="image/magixland logo.jpg" alt="Magnolia Group Logo">
+            <img src="image/magixland logo.jpg" alt="Logo">
         </div>
         <button class="btn btn-accent" onclick="togglePopup(true)">Enquire Now</button>
     </header>
 
-  
+    
 
     <div id="imageModal">
         <span class="close-modal" onclick="closeModal()">×</span>
@@ -337,6 +399,7 @@
                 <p>Premium villa plots in Bidadi. Build your legacy in a 10-acre lush green gated community.</p>
                 
                 <div class="price-tag">₹ 33.60 L - 58.80 L*</div>
+                
                 
             </div>
 
@@ -356,11 +419,11 @@
                     </div>
                     <div class="input-group">
                         <i class="fas fa-phone-alt"></i>
-                        <input type="tel" name="phone" class="form-control" placeholder="Mobile Number (+91)" pattern="[0-9]{10}" required>
+                        <input type="tel" name="phone" class="form-control" placeholder="Mobile Number" pattern="[0-9]{10}" required>
                     </div>
                     
-                    <div style="font-size: 0.8rem; margin-bottom: 15px; color: #666;">
-                        <input type="checkbox" id="terms" checked required> I agree to be contacted by Magnolia Group.
+                    <div style="font-size: 0.75rem; margin-bottom: 12px; color: #666;">
+                        <input type="checkbox" id="terms" checked required> I agree to be contacted.
                     </div>
 
                     <button type="submit" class="btn-submit">Get Call Back <i class="fas fa-arrow-right" style="margin-left:5px;"></i></button>
@@ -389,8 +452,8 @@
         </div>
         <div class="about-grid">
             <div class="about-text" data-aos="fade-right">
-                <p style="margin-bottom: 20px;">Magnolia Rain Tree presents plots designed to reflect a contemporary lifestyle. Strategically located in Bidadi, this project guarantees a hassle-free lifestyle with close proximity to schools, hospitals, and recreational areas.</p>
-                <p style="margin-bottom: 20px;">Loaded with amenities and strictly adhering to Vastu/Feng Shui principles, Rain Tree is an address only for the privileged few. The 10.13-acre enclave offers a magnificent view and a perfect example of comfort and luxury.</p>
+                <p style="margin-bottom: 15px;">Magnolia Rain Tree presents plots designed to reflect a contemporary lifestyle. Strategically located in Bidadi, this project guarantees a hassle-free lifestyle with close proximity to schools, hospitals, and recreational areas.</p>
+                <p style="margin-bottom: 20px;">Loaded with amenities and strictly adhering to Vastu/Feng Shui principles, Rain Tree is an address only for the privileged few.</p>
                 <button class="btn btn-primary" onclick="togglePopup(true)">Request Project Details</button>
             </div>
             <div class="about-img" data-aos="fade-left">
@@ -434,24 +497,8 @@
                 <h4>Kids Play Area</h4>
             </div>
             <div class="amenity-card" data-aos="fade-up">
-                <i class="fas fa-praying-hands"></i>
-                <h4>Yoga Deck</h4>
-            </div>
-            <div class="amenity-card" data-aos="fade-up">
-                <i class="fas fa-table-tennis"></i>
-                <h4>Table Tennis</h4>
-            </div>
-            <div class="amenity-card" data-aos="fade-up">
-                <i class="fas fa-building"></i>
-                <h4>Club House</h4>
-            </div>
-            <div class="amenity-card" data-aos="fade-up">
                 <i class="fas fa-shield-alt"></i>
                 <h4>24/7 Security</h4>
-            </div>
-            <div class="amenity-card" data-aos="fade-up">
-                <i class="fas fa-recycle"></i>
-                <h4>Sewage Treatment</h4>
             </div>
         </div>
     </section>
@@ -489,14 +536,13 @@
                     </tr>
                     <tr>
                         <td>Large</td>
-                        <td>40 x 50 / Custom</td>
-                        <td>Up to 2100</td>
+                        <td>40 x 50</td>
+                        <td>2100</td>
                         <td>₹ 58.80 Lakhs</td>
                         <td><span style="color:green; font-weight:600">Available</span></td>
                     </tr>
                 </tbody>
             </table>
-            <p style="text-align: center; padding: 15px; font-size: 0.8rem; color: #777;">*Prices exclude registration and other charges. Subject to change.</p>
         </div>
     </section>
 
@@ -509,12 +555,10 @@
                 <img src="image/img3.jpg" alt="Magnolia Group">
             </div>
             <div class="builder-text" data-aos="fade-left">
-                <div class="builder-logo">
-                    <h3 style="color:var(--primary-color); font-weight:800; font-size:1.8rem;">Magnolia <span style="color:var(--accent-color)">Group</span></h3>
-                </div>
-                <p>Magnolia Group is an innovative group of companies involved in land development and layout formation in and around Bangalore. In an arena crowded with players big and small, the Magnolia group stands apart.</p>
+                
+                <p>Magnolia Group is an innovative group of companies involved in land development and layout formation in and around Bangalore.</p>
                 <br>
-                <p>For over <strong>10 years</strong> now, the Magnolia group has created homes, apartments, and residential enclaves that guarantee uncompromising quality and exceptional living environments. They have successfully delivered projects like Magnolia Valley Woods and Magnolia Cedar Court.</p>
+                <p>For over <strong>10 years</strong> now, the Magnolia group has created homes, apartments, and residential enclaves that guarantee uncompromising quality.</p>
             </div>
         </div>
     </section>
@@ -524,13 +568,13 @@
             <h2>Project Gallery</h2>
         </div>
         <div class="gallery-grid">
-            <div class="gallery-item" onclick="openModal('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=800')">
+            <div class="gallery-item" onclick="openModal('./image/img1.jpg')">
                 <img src="image/img1.jpg" alt="G1">
             </div>
-            <div class="gallery-item" onclick="openModal('https://images.unsplash.com/photo-1564013799919-ab600027ffc6?q=80&w=800')">
+            <div class="gallery-item" onclick="openModal('./image/img2.jpg')">
                 <img src="image/img2.jpg" alt="G2">
             </div>
-            <div class="gallery-item" onclick="openModal('https://images.unsplash.com/photo-1580587771525-78b9dba3b91d?q=80&w=800')">
+            <div class="gallery-item" onclick="openModal('./image/img3.jpg')">
                 <img src="image/img3.jpg" alt="G3">
             </div>
         </div>
@@ -539,7 +583,6 @@
     <section id="faq" class="section-padding">
         <div class="section-header" data-aos="fade-up">
             <h2>Frequently Asked Questions</h2>
-            <p>Everything you need to know about Magnolia Rain Tree</p>
         </div>
         <div class="faq-container" data-aos="fade-up">
             <div class="faq-item">
@@ -548,7 +591,7 @@
                     <i class="fas fa-plus"></i>
                 </div>
                 <div class="faq-answer">
-                    Yes, Magnolia Rain Tree is fully approved by BMRDA (Bangalore Metropolitan Region Development Authority) and has clear titles. The RERA registration number is available on request.
+                    Yes, Magnolia Rain Tree is fully approved by BMRDA (Bangalore Metropolitan Region Development Authority) and has clear titles.
                 </div>
             </div>
             <div class="faq-item">
@@ -569,22 +612,12 @@
                     Yes, the project is approved by major banks including HDFC, SBI, LIC Housing Finance, and ICICI for hassle-free plot loans.
                 </div>
             </div>
-            <div class="faq-item">
-                <div class="faq-question">
-                    Can I visit the site?
-                    <i class="fas fa-plus"></i>
-                </div>
-                <div class="faq-answer">
-                    Absolutely! We provide free site visits from our corporate office. Please click on the "Enquire Now" button or call us to schedule your visit.
-                </div>
-            </div>
         </div>
     </section>
 
     <section id="contact" class="section-padding bg-light">
         <div class="section-header" data-aos="fade-up">
             <h2>Location & Contact</h2>
-            <p>Visit the site to experience the location.</p>
         </div>
         <div class="contact-grid">
             <div class="contact-card" data-aos="fade-right">
@@ -609,12 +642,11 @@
                         <p>info@magixland.in</p>
                     </div>
                 </div>
-                
             </div>
 
             <div class="map-wrapper" data-aos="fade-left">
                 <iframe 
-                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3889.584742424242!2d77.38!3d12.8!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTLCsDQ4JzAwLjAiTiA3N8KwMjInNDguMCJF!5e0!3m2!1sen!2sin!4v1620000000000!5m2!1sen!2sin" 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3889.375626343588!2d77.3792!3d12.8715!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae499a38555555%3A0x6a0c0b0b0b0b0b0b!2sBidadi%2C%20Karnataka!5e0!3m2!1sen!2sin!4v1600000000000!5m2!1sen!2sin" 
                     width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy">
                 </iframe>
             </div>
@@ -623,10 +655,10 @@
 
     <footer>
         <div class="footer-content">
-            <img src="image/magixland logo.jpg" alt="magixland group" style="max-width: 180px; margin-bottom: 15px; border-radius: 5px;">
+             <h2 style="color:white;">Magixland</h2>
         </div>
         <div style="text-align: center; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 20px;">
-            <p>© 2026 Magixland Group. All rights reserved. | <a href="#" style="color:#aaa; text-decoration:none;">Privacy Policy</a></p>
+            <p>© 2026 Magixland Group. All rights reserved.</p>
         </div>
     </footer>
 
@@ -655,15 +687,12 @@
 
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script>
-        // Initialize Animations
-        AOS.init({ duration: 800, once: true, offset: 100 });
+        AOS.init({ duration: 800, once: true, offset: 50 }); // Reduced offset for mobile
 
-        // Popup Logic
         function togglePopup(show) {
             document.getElementById('popupOverlay').style.display = show ? 'flex' : 'none';
         }
 
-        // Image Modal Logic
         function openModal(src) {
             const modal = document.getElementById('imageModal');
             document.getElementById('modalImg').src = src;
@@ -673,34 +702,25 @@
             document.getElementById('imageModal').style.display = "none";
         }
 
-        // FAQ Logic (Accordion)
         document.querySelectorAll('.faq-question').forEach(item => {
             item.addEventListener('click', () => {
                 const parent = item.parentNode;
-                
-                // Close others
                 document.querySelectorAll('.faq-item').forEach(child => {
                     if (child !== parent) {
                         child.classList.remove('active');
                     }
                 });
-
-                // Toggle current
                 parent.classList.toggle('active');
             });
         });
 
-        // Form Handling
         document.querySelectorAll('.sheet-form').forEach(form => {
             form.addEventListener('submit', e => {
                 e.preventDefault();
                 const btn = form.querySelector('button');
                 const originalText = btn.innerHTML;
-                
                 btn.innerHTML = "Sending...";
                 btn.disabled = true;
-
-                // Simulate success
                 setTimeout(() => {
                     alert('Thank you! We will share the details shortly.');
                     form.reset();
